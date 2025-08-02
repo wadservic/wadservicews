@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WAD SERVICE - WhatsApp Contacts</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 30px;
+      background: #f9f9f9;
+    }
+    img.logo {
+      width: 150px;
+      margin-bottom: 15px;
+    }
+    h1 {
+      color: #333;
+      font-size: 22px;
+    }
+    .instruction {
+      font-weight: bold;
+      margin: 20px auto;
+      color: #000;
+    }
+    .btn {
+      display: block;
+ width: 80%;
+      max-width: 300px;
+      margin: 15px auto;
+      padding: 15px;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      color: white;
+      text-decoration: none;
+    }
+    .btn-1xbet { background-color: #1c6dd0; }
+    .btn-betwinner { background-color: #28a745; }
+    .btn-melbet { background-color: #f0ad4e; }
+  </style>
+</head>
+<body>
+  <img class="logo" src="logo.jpeg" alt="WAD SERVICE Logo" />
+  <h1>WAD SERVICE</h1>
+
+    
+  <div class="instruction">
+    « Choisis et clique sur le site sur lequel tu veux effectuer ton dépôt ou retrait »
+  </div>
+
+  <a class="btn btn-1xbet" href="https://wa.me/22654033147?text=Bonjour%2C+j%27aimerais+avoir+plus+d%27infos+sur+1xBet" target="_blank">🔵 1xBet</a>
+  <a class="btn btn-betwinner" href="https://wa.me/22606489832?text=Bonjour%2C+j%27aimerais+avoir+plus+d%27infos+sur+Betwinner" target="_blank">🟢 Betwinner</a>
+  <a class="btn btn-melbet" href="https://wa.me/22657416153?text=Bonjour%2C+j%27aimerais+avoir+plus+d%27infos+sur+Melbet" target="_blank">🟠 Melbet</a>
+</body>
+</html>
